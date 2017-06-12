@@ -9,5 +9,5 @@ Install Sourcetree
 * Run the downloaded package to install the app
 * Logon into your atlassian account or create one
 * When in this step enter your preferred repository host credentials. For VisualStudio.com you can do it later, then you can click the **Skip Setup** button.
-![Connect as Account](../master/images/connectAnAccount.png?raw=true)
+![Connect as Account](images/connectAnAccount.png)
 
