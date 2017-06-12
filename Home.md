@@ -4,9 +4,11 @@ Welcome to the sourcetree-git-flow wiki!
 Sections
 --------
 
-* Download Sourcetree
-* Create a new repository
-* Create a repository from an existing solution
+* [Overview](Overview.md)
+* [Download Sourcetree](Download-Sourcetree.md)
+* [Glosary](Glosary.md)
+* [Create a new repository](Create-a-new-repository.md)
+* Create a repository from an existing Visual Studio solution
 * Ignore files
 * Stage files
 * Commit
@@ -17,4 +19,3 @@ Sections
   * Features
   * Releases
   * Hotfixes
-
