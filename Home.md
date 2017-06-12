@@ -8,8 +8,8 @@ Sections
 * [Download Sourcetree](Download-Sourcetree)
 * [Glosary](Glosary)
 * [Create a new repository](Create-a-new-repository)
-* Create a repository from an existing Visual Studio solution
-* Ignore files
+* [Create a repository from an existing Visual Studio solution](Create-a-repository-from-an-existing-visual-studio-sulution)
+* [Ignore files](Ignore-files)
 * Stage files
 * Commit
 * Push
