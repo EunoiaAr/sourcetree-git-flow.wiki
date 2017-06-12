@@ -19,3 +19,4 @@ Sections
   * Features
   * Releases
   * Hotfixes
+* Enhance your Sourcetree with external tools

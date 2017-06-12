@@ -8,3 +8,5 @@ For now we need to know that Git is esencially command line based, so for people
 [Sourcetree](http://sourcetreeapp.com) is a full featured User Interface (UI) for Git, that helps you working with Git if you don't want to use the command line for some reason.
 
 [Git-Flow](http://nvie.com/posts/a-successful-git-branching-model/) is a way to organize branches (lines of time of work) when using Git.
+
+[Download Sourcetree >>](Download-Sourcetree)

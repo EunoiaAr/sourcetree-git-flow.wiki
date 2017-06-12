@@ -34,12 +34,15 @@ Install Sourcetree
 
 ![Prompt for Sourcetree 2.1](images/PromptForSourcetree2.1.png)
 
-* If you click yes, you'll see nothing new for a little while then this other prompt will popup
+* If you click yes, you'll see nothing new for a little while, then this other prompt will popup
 
 ![Prompt to restart Sourcetree](images/PromptToRestartSourcetree.png)
 
 * Click ok, then close and reopen Sourcetree to see the new version. When Sourcetree is open again you can open the About Box and you'll see something like this.
 
-![About Sourcetree](images/AbountSourcetree.png)
+![About Sourcetree](images/AboutSourcetree.png)
 
-* Now you're ready!! 
+* Now you're ready!!
+
+[<< Overview](Overview)
+[Glosary >>](Glosary)

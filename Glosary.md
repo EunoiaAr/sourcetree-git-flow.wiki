@@ -12,3 +12,5 @@ In this branch is usually kept the timeline of *production* files, the one that'
 
 There are other branches, following git-flow, there's another known one named **develop**, that's the one keeping the timeline of *in development* files.
 
+[<< Download Sourcetree](Download-Sourcetree)
+[Create a new repository >>](Create-a-new-repository)
