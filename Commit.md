@@ -3,4 +3,4 @@ Commit
 
 ...
 
-[<< Stage files](Stage-files) | [Push >>](Push)
+[<< Stage files](Stage-files) | [Ignore files >>](Ignore-files)

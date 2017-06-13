@@ -2,5 +2,4 @@ Stage Files
 ===========
 
 ...
-
-[<< Ignore files](Ignore-files) | [Commit >>](Commit)
+[<< Create a new repository](Create-a-new-repository) | [Commit >>](Commit)
