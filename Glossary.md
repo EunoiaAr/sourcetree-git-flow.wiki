@@ -1,6 +1,3 @@
-Glosary
-=======
-
 As with every new tool, when working with Git, there's a vocabulary commonly used we need to understand. I am writing a little bit about it as follows.
 
 A **repository** is the database where you store the history of your files. 

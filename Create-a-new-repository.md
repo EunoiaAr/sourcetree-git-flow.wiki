@@ -1,6 +1,3 @@
-Create a new repository
-=======================
-
 To create a new repository with Sourcetree we simply need to click the plus sign icon (Create), within the Local Repositories view, 
 
 ![Create Repository Button](images/clickCreate.png)

@@ -1,6 +1,3 @@
-Download Sourcetree
-===================
-
 To download sourcetree from this link [sourcetreeapp.com](http://sourcetreeapp.com) and click the **Download** button
 
 Install Sourcetree
