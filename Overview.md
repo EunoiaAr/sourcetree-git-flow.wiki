@@ -1,6 +1,3 @@
-Overview
-========
-
 [Git](https://git-scm.com/) is a Source Control Management system where you can keep a history of your project's files. It has several advantages over other systems such as SVN, CVS, TFS, etc, but we will defer explaining those differences/advantages to the rest of the wiki.
 
 For now we need to know that Git is esencially command line based, so for people not used to work the command line way, it's kind of difficult to get into it, and therefore use its advantages.
