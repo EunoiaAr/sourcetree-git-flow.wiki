@@ -33,4 +33,4 @@ What we can do is to click the **Open in Explorer** button to open explorer in t
 
 For example we can create a text file now, name it readme.txt and go back to Sourcetree to see what we got.
 
-[<< Glosary](Glosary) | [Stage files >>](Stage-files)
+[<< Glossary](Glossary) | [Stage files >>](Stage-files)

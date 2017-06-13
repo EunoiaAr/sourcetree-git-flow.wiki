@@ -6,7 +6,7 @@ Sections
 
 * [Overview](Overview)
 * [Download Sourcetree](Download-Sourcetree)
-* [Glosary](Glosary)
+* [Glossary](Glossary)
 * [Create a new repository](Create-a-new-repository)
 * [Stage files](Stage-files)
 * [Commit](Commit)

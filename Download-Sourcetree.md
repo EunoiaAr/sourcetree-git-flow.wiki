@@ -44,4 +44,4 @@ Install Sourcetree
 
 * Now you're ready!!
 
-[<< Overview](Overview) | [Glosary >>](Glosary)
+[<< Overview](Overview) | [Glossary >>](Glossary)
