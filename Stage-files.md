@@ -3,4 +3,4 @@ Stage Files
 
 ...
 
-[<< Ignore files](Ignore-files) | [Commit >>](Commit.md)
+[<< Ignore files](Ignore-files) | [Commit >>](Commit)
