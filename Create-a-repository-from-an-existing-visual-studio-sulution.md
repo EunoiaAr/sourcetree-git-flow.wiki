@@ -1,3 +1,2 @@
-To create a new repository with Sourcetree 
 
-[<< Ignore files](Ignore-files) | [Push >>](Push)
+[<< Commit](Commit) | [Ignore files >>](Ignore-files)

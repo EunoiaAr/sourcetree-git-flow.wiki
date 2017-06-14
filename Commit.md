@@ -25,4 +25,4 @@ That would select both lines, the removed (light red) and the added (light green
 
 You have staged only the changed line, and that was what you wanted so you can commit only that. Add a comment and click commit. The rest of the files that were modified were not included in this commit, only the line you wanted was, that's a good granularity right?
 
-[<< Stage files](Stage-files) | [Ignore files >>](Ignore-files)
+[<< Stage files](Stage-files) | [Create a repository from an existing Visual Studio solution >>](Create-a-repository-from-an-existing-visual-studio-sulution)
