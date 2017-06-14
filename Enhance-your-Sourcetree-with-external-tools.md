@@ -1,3 +1,3 @@
 ...
 
-[<< Git-flow: Hotfixes](Git-flow_hotfixes)
+[<< \[Git Flow\] Hotfixes]([Git-flow]-Hotfixes)

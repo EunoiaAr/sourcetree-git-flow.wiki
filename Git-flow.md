@@ -1,3 +1,3 @@
 ...
 
-[<< Ignore files](Ignore-files) | [Git-Flow:Setup >>](Git-flow_setup)
+[<< Ignore files](Ignore-files) | [\[Git Flow\] Setup >>]([Git-flow]-setup)
