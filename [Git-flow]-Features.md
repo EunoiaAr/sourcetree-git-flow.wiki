@@ -1,3 +1,3 @@
 ...
 
-[<< \[Git Flow\] Setup]([Git-flow]-Setup) | [\[Git Flow\] Releases >>](Git-flow-Releases)
+[<< \[Git Flow\] Setup]([Git-flow]-Setup) | [\[Git Flow\] Releases >>]([Git-flow]-Releases)
