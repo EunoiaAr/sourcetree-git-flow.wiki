@@ -1,1 +1,1 @@
-[<< Git-flow](Git-flow) | [Features >>](Git-flow_features)
+[<< Git-flow](Git-flow) | [\[Git Flow\] Features >>]([Git-flow]-Features)
